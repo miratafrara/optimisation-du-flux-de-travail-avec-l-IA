@@ -1,0 +1,8 @@
+1. Identifier les erreurs HTML et CSS et corrigez les
+
+2. propose moi une version corrigée de code 
+
+3. Transformez ce code en un composant réutilisable :
+Card(title, price, features) et reformule le code en html css javascript pur 
+
+4. améliorer le syle css de ce fichier
